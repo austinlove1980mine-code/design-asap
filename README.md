@@ -4,7 +4,7 @@ A static, mobile-friendly storefront for DIY interior design bundles. The store 
 
 ## Publish with GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` publishes the site on pushes to `main`. In the repository's **Settings → Pages**, set the source to **GitHub Actions**. The resulting URL will appear in the Pages settings.
+In the repository's **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub will publish the site at `https://austinlove1980mine-code.github.io/design-asap/`.
 
 ## Before promoting products
 
